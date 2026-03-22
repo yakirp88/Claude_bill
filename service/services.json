@@ -1,0 +1,11 @@
+{
+  "id": "com.pikudhaoref.alertoverlay",
+  "description": "Pikud HaOref Alert Overlay Background Service",
+  "engine": "node",
+  "executable": "index.js",
+  "services": [
+    {
+      "name": "com.pikudhaoref.alertoverlay.service"
+    }
+  ]
+}

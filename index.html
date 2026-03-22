@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, height=1080" />
+  <title>התראות פיקוד העורף</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Overlay container – hidden until an alert fires -->
+  <div id="alert-overlay" class="overlay hidden" role="alert" aria-live="assertive">
+
+    <!-- Top banner (always visible when an alert is active) -->
+    <div id="alert-banner" class="alert-banner">
+      <div class="banner-icon">
+        <img src="assets/siren.svg" alt="אזעקה" />
+      </div>
+      <div class="banner-text">
+        <span id="alert-title" class="alert-title">אזעקה</span>
+        <span id="alert-instruction" class="alert-instruction">היכנסו למרחב מוגן מיד</span>
+      </div>
+      <div id="countdown-wrap" class="countdown-wrap">
+        <span id="countdown" class="countdown">90</span>
+        <span class="countdown-label">שניות</span>
+      </div>
+    </div>
+
+    <!-- Areas list -->
+    <div id="areas-container" class="areas-container">
+      <span class="areas-label">אזורים מוזהרים:</span>
+      <div id="areas-list" class="areas-list"></div>
+    </div>
+
+  </div>
+
+  <!-- Status indicator (small, always visible in corner) -->
+  <div id="status-dot" class="status-dot status-ok" title="מחובר לפיקוד העורף"></div>
+
+  <script src="js/webos-bridge.js"></script>
+  <script src="js/alert-service.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

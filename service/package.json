@@ -1,0 +1,9 @@
+{
+  "name": "com.pikudhaoref.alertoverlay.service",
+  "version": "1.0.0",
+  "description": "Pikud HaOref background polling service for webOS",
+  "main": "index.js",
+  "dependencies": {
+    "webos-service": "*"
+  }
+}

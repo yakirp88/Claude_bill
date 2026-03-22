@@ -1,0 +1,20 @@
+{
+  "id": "com.pikudhaoref.alertoverlay",
+  "version": "1.0.0",
+  "vendor": "Pikud HaOref Alert System",
+  "type": "web",
+  "main": "index.html",
+  "title": "התראות פיקוד העורף",
+  "icon": "assets/icon.png",
+  "largeIcon": "assets/icon-large.png",
+  "bgColor": "transparent",
+  "transparent": true,
+  "noWindow": false,
+  "requiredPermissions": [
+    "time.query",
+    "activity.operation",
+    "com.webos.service.alarm"
+  ],
+  "resolution": "1920x1080",
+  "widgetSize": "fullscreen"
+}
